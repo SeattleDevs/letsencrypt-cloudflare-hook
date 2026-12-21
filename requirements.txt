@@ -4,4 +4,4 @@ dnspython==2.9.2
 idna==3.22
 requests==2.34.2
 tld==0.13.2
-urllib3==2.8.0
+urllib3==2.8.1
